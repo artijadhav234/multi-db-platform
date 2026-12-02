@@ -1,0 +1,259 @@
+[
+  {
+    "sku": "E-1001",
+    "name": "Wireless Earbuds Pro",
+    "category": "Electronics",
+    "price": 2499,
+    "stock": 120,
+    "description": "Noise-reducing earbuds with a charging case.",
+    "tags": [
+      "audio",
+      "wireless"
+    ],
+    "specs": {
+      "battery_hours": 24,
+      "bluetooth": "5.3",
+      "water_resistant": true
+    },
+    "reviews": [
+      {
+        "user_id": 1,
+        "rating": 5,
+        "comment": "Great sound and battery.",
+        "date": "2026-05-10"
+      },
+      {
+        "user_id": 4,
+        "rating": 4,
+        "comment": "Good value.",
+        "date": "2026-05-11"
+      }
+    ]
+  },
+  {
+    "sku": "E-1002",
+    "name": "Smartwatch Fit 2",
+    "category": "Electronics",
+    "price": 4999,
+    "stock": 60,
+    "description": "Fitness smartwatch with heart-rate and sleep tracking.",
+    "tags": [
+      "wearable",
+      "fitness"
+    ],
+    "specs": {
+      "battery_hours": 96,
+      "bluetooth": "5.2",
+      "display": "1.4 inch AMOLED"
+    },
+    "reviews": [
+      {
+        "user_id": 2,
+        "rating": 4,
+        "comment": "Accurate tracking.",
+        "date": "2026-05-10"
+      }
+    ]
+  },
+  {
+    "sku": "E-1003",
+    "name": "Power Bank 20000mAh",
+    "category": "Electronics",
+    "price": 1799,
+    "stock": 150,
+    "description": "Fast-charging power bank with two USB ports.",
+    "tags": [
+      "charging",
+      "travel"
+    ],
+    "specs": {
+      "capacity_mah": 20000,
+      "ports": 3
+    },
+    "reviews": []
+  },
+  {
+    "sku": "E-1004",
+    "name": "Bluetooth Speaker Mini",
+    "category": "Electronics",
+    "price": 1499,
+    "stock": 90,
+    "description": "Pocket speaker with deep bass.",
+    "tags": [
+      "audio",
+      "portable"
+    ],
+    "specs": {
+      "battery_hours": 12,
+      "bluetooth": "5.0"
+    },
+    "reviews": []
+  },
+  {
+    "sku": "B-2001",
+    "name": "Python Crash Cookbook",
+    "category": "Books",
+    "price": 649,
+    "stock": 200,
+    "description": "Practical Python recipes for beginners.",
+    "tags": [
+      "python",
+      "programming"
+    ],
+    "specs": {
+      "author": "A. Sharma",
+      "pages": 320,
+      "language": "English"
+    },
+    "reviews": []
+  },
+  {
+    "sku": "B-2002",
+    "name": "Data Engineering Handbook",
+    "category": "Books",
+    "price": 899,
+    "stock": 80,
+    "description": "Pipelines, warehouses and ETL explained simply.",
+    "tags": [
+      "data",
+      "etl"
+    ],
+    "specs": {
+      "author": "R. Menon",
+      "pages": 410,
+      "language": "English"
+    },
+    "reviews": [
+      {
+        "user_id": 3,
+        "rating": 5,
+        "comment": "Clear explanations of ETL.",
+        "date": "2026-05-10"
+      }
+    ]
+  },
+  {
+    "sku": "B-2003",
+    "name": "Network Security Basics",
+    "category": "Books",
+    "price": 549,
+    "stock": 100,
+    "description": "Introduction to packets, firewalls and threats.",
+    "tags": [
+      "security",
+      "networking"
+    ],
+    "specs": {
+      "author": "S. Kapoor",
+      "pages": 280,
+      "language": "English"
+    },
+    "reviews": []
+  },
+  {
+    "sku": "H-3001",
+    "name": "Stainless Steel Bottle",
+    "category": "Home",
+    "price": 599,
+    "stock": 300,
+    "description": "Insulated bottle that keeps drinks cold for 24 hours.",
+    "tags": [
+      "kitchen",
+      "travel"
+    ],
+    "specs": {
+      "material": "stainless steel",
+      "capacity_ml": 750
+    },
+    "reviews": [
+      {
+        "user_id": 5,
+        "rating": 5,
+        "comment": "Keeps water cold all day.",
+        "date": "2026-05-10"
+      }
+    ]
+  },
+  {
+    "sku": "H-3002",
+    "name": "LED Desk Lamp",
+    "category": "Home",
+    "price": 1299,
+    "stock": 70,
+    "description": "Adjustable desk lamp with three brightness levels.",
+    "tags": [
+      "lighting",
+      "study"
+    ],
+    "specs": {
+      "material": "aluminium",
+      "power_w": 9
+    },
+    "reviews": []
+  },
+  {
+    "sku": "F-4001",
+    "name": "Running Shoes Lite",
+    "category": "Fashion",
+    "price": 2999,
+    "stock": 110,
+    "description": "Lightweight running shoes with breathable mesh.",
+    "tags": [
+      "shoes",
+      "running"
+    ],
+    "specs": {
+      "sizes": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "color": "black"
+    },
+    "reviews": [
+      {
+        "user_id": 6,
+        "rating": 3,
+        "comment": "Runs a bit small.",
+        "date": "2026-05-10"
+      }
+    ]
+  },
+  {
+    "sku": "F-4002",
+    "name": "Cotton Backpack",
+    "category": "Fashion",
+    "price": 1199,
+    "stock": 140,
+    "description": "Everyday backpack with a laptop sleeve.",
+    "tags": [
+      "bag",
+      "college"
+    ],
+    "specs": {
+      "capacity_l": 25,
+      "color": "navy"
+    },
+    "reviews": []
+  },
+  {
+    "sku": "S-5001",
+    "name": "Yoga Mat Pro",
+    "category": "Sports",
+    "price": 899,
+    "stock": 130,
+    "description": "Non-slip 6 mm yoga mat.",
+    "tags": [
+      "yoga",
+      "fitness"
+    ],
+    "specs": {
+      "thickness_mm": 6,
+      "length_cm": 183
+    },
+    "reviews": []
+  }
+]
